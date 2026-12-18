@@ -83,12 +83,29 @@
 
       <div class="row g-5">
         <div class="col-lg-5 order-2 order-lg-1">
-          <div class="bg-obsidian text-white p-4 p-md-5 rounded-4 h-100" style="border: 1px solid var(--border-gold);">
+          <div class="bg-obsidian text-white p-4 p-md-5 rounded-4 h-100 d-flex flex-column" style="border: 1px solid var(--border-gold);">
             <h2 class="h3 fw-bold text-gold-light mb-4">Dhaka Headquarters</h2>
             <p class="mb-3"><i class="fa-solid fa-location-dot text-gold-light me-2"></i> Dhaka, Bangladesh, 1100</p>
             <p class="mb-3"><i class="fa-solid fa-phone text-gold-light me-2"></i> <a href="tel:+8801950464197" class="text-white">+880 1950-464197</a></p>
             <p class="mb-3"><i class="fa-solid fa-envelope text-gold-light me-2"></i> <a href="mailto:tasfiyaanur.0199@gmail.com" class="text-white">tasfiyaanur.0199@gmail.com</a></p>
             <p class="mb-0"><i class="fa-regular fa-clock text-gold-light me-2"></i> Sat – Thu: 9:30 AM – 6:30 PM (BST)</p>
+
+            <!-- Embedded Google Maps Filling Remaining Height of Headquarters Card -->
+            <div class="dhaka-map-card mt-4 flex-grow-1 d-flex flex-column w-100" aria-label="Tasfia Landmark Dhaka 1100 Location Map">
+              <iframe
+                class="dhaka-map-iframe flex-grow-1"
+                src="https://www.google.com/maps?q=Dhaka+1100,+Bangladesh&output=embed"
+                width="100%"
+                style="border:0; display: block; width: 100%; height: 100%; min-height: 240px;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Tasfia Landmark Construction Dhaka Office Map"></iframe>
+              <div class="dhaka-map-footer">
+                <span><i class="fa-solid fa-location-dot text-gold-light me-1"></i> Dhaka, Bangladesh, 1100</span>
+                <a href="https://www.google.com/maps?q=Dhaka+1100,+Bangladesh" target="_blank" rel="noopener noreferrer" class="text-gold-light fw-semibold">Open in Maps <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i></a>
+              </div>
+            </div>
           </div>
         </div>
         <div class="col-lg-7 order-1 order-lg-2">
@@ -105,28 +122,6 @@
                 <div class="col-12"><button type="submit" class="btn btn-gold px-4">Send Message</button></div>
               </div>
             </form>
-          </div>
-        </div>
-      </div>
-
-      <!-- Full-Width Embedded Google Maps at Bottom of Contact Section -->
-      <div class="row mt-5 pt-2">
-        <div class="col-12">
-          <div class="dhaka-map-card mt-0 shadow-lg" aria-label="Tasfia Landmark Dhaka 1100 Location Map">
-            <iframe
-              class="dhaka-map-iframe"
-              src="https://www.google.com/maps?q=Dhaka+1100,+Bangladesh&output=embed"
-              width="100%"
-              height="360"
-              style="border:0; display: block;"
-              allowfullscreen=""
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              title="Tasfia Landmark Construction Dhaka Office Map"></iframe>
-            <div class="dhaka-map-footer">
-              <span><i class="fa-solid fa-location-dot text-gold-light me-1"></i> Dhaka, Bangladesh, 1100</span>
-              <a href="https://www.google.com/maps?q=Dhaka+1100,+Bangladesh" target="_blank" rel="noopener noreferrer" class="text-gold-light fw-semibold">Open in Google Maps <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i></a>
-            </div>
           </div>
         </div>
       </div>
