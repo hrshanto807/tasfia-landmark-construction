@@ -182,7 +182,79 @@ a {
   }
 }
 
-/* Buttons */
+/* Luxury Kinetic Buttons */
+.btn-gold,
+.btn-outline-gold,
+.btn-obsidian,
+.btn-outline-navy,
+.filter-pill {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.btn-gold::before,
+.btn-outline-gold::before,
+.btn-obsidian::before,
+.filter-pill::before {
+  content: "";
+  position: absolute;
+  top: -15%;
+  left: -135%;
+  width: 65%;
+  height: 130%;
+  background: linear-gradient(
+    115deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.36) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-22deg);
+  pointer-events: none;
+  z-index: 1;
+  transition: left 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-gold::before {
+  animation: btnGoldPeriodicSheen 5.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes btnGoldPeriodicSheen {
+  0%, 74% { left: -135%; }
+  100% { left: 155%; }
+}
+
+.btn-gold:hover::before,
+.btn-outline-gold:hover::before,
+.btn-obsidian:hover::before,
+.filter-pill:hover::before {
+  animation: none;
+  left: 155%;
+}
+
+.btn i.fa-arrow-right,
+.btn-gold i.fa-arrow-right,
+.btn-outline-gold i.fa-arrow-right,
+.btn-obsidian i.fa-arrow-right {
+  display: inline-block;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn:hover i.fa-arrow-right,
+.btn-gold:hover i.fa-arrow-right,
+.btn-outline-gold:hover i.fa-arrow-right,
+.btn-obsidian:hover i.fa-arrow-right {
+  transform: translateX(5px);
+}
+
+.btn-gold:active,
+.btn-outline-gold:active,
+.btn-obsidian:active,
+.btn-outline-navy:active,
+.filter-pill:active {
+  transform: translateY(0) scale(0.97) !important;
+}
+
 .btn-gold {
   background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold-primary) 55%, var(--gold-dark) 100%);
   color: var(--navy-deep);
@@ -201,7 +273,7 @@ a {
   background: linear-gradient(135deg, #F9DA78, var(--gold-primary));
   color: var(--navy-deep);
   transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(212, 161, 42, 0.46);
+  box-shadow: 0 14px 32px rgba(212, 161, 42, 0.52), 0 0 18px rgba(242, 201, 76, 0.3);
 }
 
 .btn-outline-gold {
@@ -223,6 +295,7 @@ a {
   color: var(--navy-deep);
   border-color: var(--gold-primary);
   transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(212, 161, 42, 0.42);
 }
 
 .btn-obsidian {
@@ -242,6 +315,7 @@ a {
   color: var(--navy-deep);
   border-color: var(--gold-primary);
   transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(212, 161, 42, 0.42);
 }
 
 .btn-outline-navy {
