@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Details | Tasfia Landmark Construction</title>
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="stylesheet" href="assets/fonts/poppins/400.css">
+  <link rel="stylesheet" href="assets/fonts/poppins/500.css">
+  <link rel="stylesheet" href="assets/fonts/poppins/600.css">
+  <link rel="stylesheet" href="assets/fonts/poppins/700.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ==================== UNIFIED HEADER ==================== -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-luxury global-navbar navbar-solid" aria-label="Main Navigation">
+    <div class="container">
+      <a class="navbar-brand brand-mark py-0" href="index.html" aria-label="Tasfia Landmark Construction Home">
+        <img src="assets/images/logo.png" alt="Tasfia Landmark Construction Logo" class="brand-logo-img">
+      </a>
+
+      <div class="d-flex align-items-center ms-auto">
+        <button type="button" class="mobile-menu-trigger" id="openArchMenu" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="archMenuOverlay">
+          <span class="mobile-menu-label">MENU</span>
+          <span class="mobile-menu-bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Dimmed Backdrop for Slide-In Drawer -->
+  <div id="archMenuBackdrop" class="arch-menu-backdrop" aria-hidden="true"></div>
+
+  <!-- Sleek Slide-In Mobile & Desktop Menu Drawer -->
+  <aside id="archMenuOverlay" class="arch-menu-overlay" aria-label="Site Navigation Drawer" aria-hidden="true">
+    <div class="arch-drawer-inner">
+      <div class="arch-drawer-header">
+        <a class="brand-mark" href="index.html" aria-label="Tasfia Landmark Construction">
+          <img src="assets/images/logo.png" alt="Tasfia Landmark Logo" class="arch-drawer-logo">
+        </a>
+        <button type="button" id="closeArchMenu" class="arch-close-btn" aria-label="Close Navigation Menu">
+          <span>CLOSE</span>
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="arch-drawer-nav" aria-label="Drawer Links">
+        <a href="index.html" class="arch-menu-link"><span>Home</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="projects.html" class="arch-menu-link"><span>Signature Projects</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="index.html#services" class="arch-menu-link"><span>Services &amp; Collections</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="index.html#processSection" class="arch-menu-link"><span>Construction Process</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="index.html#calculators" class="arch-menu-link"><span>EMI &amp; Land Tools</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="landowners.html" class="arch-menu-link"><span>Landowners (JV)</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="about.html" class="arch-menu-link"><span>About Company</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="contact.html" class="arch-menu-link"><span>Contact Concierge</span><i class="fa-solid fa-arrow-right"></i></a>
+      </nav>
+
+      <div class="arch-drawer-footer">
+        <div class="arch-drawer-contact">
+          <div><i class="fa-solid fa-phone text-gold-light me-2"></i><a href="tel:+8801950464197">+880 1950-464197</a></div>
+          <div><i class="fa-solid fa-envelope text-gold-light me-2"></i><a href="mailto:tasfiyaanur.0199@gmail.com">tasfiyaanur.0199@gmail.com</a></div>
+          <div><i class="fa-solid fa-location-dot text-gold-light me-2"></i><span>Dhaka, Bangladesh, 1100</span></div>
+        </div>
+        <button type="button" class="btn btn-gold w-100 js-open-inquiry js-close-drawer-trigger" data-project="Private Site Visit">
+          <i class="fa-regular fa-calendar-check me-2"></i> Book Site Visit
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content (Inline Title Header + Bento Gallery + Details) -->
+  <section class="section-padding bg-ivory subpage-main-section" id="projectDetailRoot">
+    <div class="container">
+      <!-- Clean Inline Project Header -->
+      <div class="mb-4 pb-4 border-bottom">
+        <nav aria-label="breadcrumb" class="mb-3">
+          <ol class="breadcrumb small mb-0">
+            <li class="breadcrumb-item"><a href="index.html" class="text-gold">Home</a></li>
+            <li class="breadcrumb-item"><a href="projects.html" class="text-gold">Projects</a></li>
+            <li class="breadcrumb-item active text-muted" id="pdBreadcrumbTitle">Residence</li>
+          </ol>
+        </nav>
+        <div class="row align-items-end g-3">
+          <div class="col-lg-8">
+            <div class="d-flex flex-wrap gap-2 mb-2">
+              <span class="badge-status badge-ongoing" id="pdStatus">Ongoing</span>
+              <span class="badge-tier border" id="pdTier">Signature Collection</span>
+            </div>
+            <h1 class="section-display-title mb-2" id="pdTitle">Tasfia Aurelia Heights</h1>
+            <p class="mb-0 text-muted fw-medium"><i class="fa-solid fa-location-dot text-gold me-2"></i><span id="pdLocation">Gulshan 2, Dhaka</span></p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <div class="small text-uppercase text-muted fw-semibold" style="letter-spacing: 0.14em;">Starting Investment</div>
+            <div class="display-6 fw-bold text-gold" id="pdPrice">BDT 6.85 Cr</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bento Gallery -->
+      <div class="row g-3 mb-5">
+        <div class="col-lg-8">
+          <img id="pdImgMain" src="assets/images/project-gulshan.jpg" alt="Main View" class="bento-main-img shadow-sm">
+        </div>
+        <div class="col-lg-4 d-flex flex-column gap-3">
+          <img id="pdImgSub1" src="assets/images/interior-luxury.jpg" alt="Interior View" class="bento-sub-img shadow-sm js-swap-gallery" style="cursor: pointer;" title="Click to enlarge">
+          <img id="pdImgSub2" src="assets/images/hero-tower.jpg" alt="Evening View" class="bento-sub-img shadow-sm js-swap-gallery" style="cursor: pointer;" title="Click to enlarge">
+        </div>
+      </div>
+
+      <div class="row g-5">
+        <!-- Left Details -->
+        <div class="col-lg-8">
+          <h3 class="h4 fw-bold mb-3">At-a-Glance Fact Sheet</h3>
+          <div class="row g-3 mb-5">
+            <div class="col-6 col-md-4"><div class="fact-sheet-item"><div class="fact-sheet-label">Unit Size</div><div class="fact-sheet-val" id="pdFactSize">3,450 Sq.Ft.</div></div></div>
+            <div class="col-6 col-md-4"><div class="fact-sheet-item"><div class="fact-sheet-label">Land Area</div><div class="fact-sheet-val" id="pdFactLand">12.5 Katha</div></div></div>
+            <div class="col-6 col-md-4"><div class="fact-sheet-item"><div class="fact-sheet-label">Building Height</div><div class="fact-sheet-val" id="pdFactFloors">B2 + G + 14</div></div></div>
+            <div class="col-6 col-md-4"><div class="fact-sheet-item"><div class="fact-sheet-label">Exclusivity</div><div class="fact-sheet-val" id="pdFactUnits">Single Unit</div></div></div>
+            <div class="col-6 col-md-4"><div class="fact-sheet-item"><div class="fact-sheet-label">Handover</div><div class="fact-sheet-val" id="pdFactHandover">Dec 2027</div></div></div>
+            <div class="col-6 col-md-4"><div class="fact-sheet-item"><div class="fact-sheet-label">Orientation</div><div class="fact-sheet-val" id="pdFactOrientation">South-East</div></div></div>
+          </div>
+
+          <ul class="nav nav-tabs nav-tabs-luxury mb-4" role="tablist">
+            <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tabOverview" type="button">Overview &amp; Amenities</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tabSpecs" type="button">BNBC &amp; Technical Specs</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tabFloorplan" type="button">Floor Layout</button></li>
+          </ul>
+
+          <div class="tab-content">
+            <div class="tab-pane fade show active" id="tabOverview">
+              <p class="lead text-dark mb-4" id="pdSummary"></p>
+              <h4 class="h5 fw-bold mb-3">Signature Amenities</h4>
+              <div class="row g-3" id="pdAmenitiesList"></div>
+            </div>
+
+            <div class="tab-pane fade" id="tabSpecs">
+              <div class="bg-white rounded-3 border p-4">
+                <table class="table table-borderless mb-0">
+                  <tbody>
+                    <tr class="border-bottom"><th class="text-muted small text-uppercase py-3" style="width: 34%;">Structural Standard</th><td class="py-3 fw-medium" id="pdSpecStructure"></td></tr>
+                    <tr class="border-bottom"><th class="text-muted small text-uppercase py-3">Concrete Grade</th><td class="py-3 fw-medium" id="pdSpecConcrete"></td></tr>
+                    <tr class="border-bottom"><th class="text-muted small text-uppercase py-3">Steel Reinforcement</th><td class="py-3 fw-medium" id="pdSpecSteel"></td></tr>
+                    <tr class="border-bottom"><th class="text-muted small text-uppercase py-3">Elevators</th><td class="py-3 fw-medium" id="pdSpecElevators"></td></tr>
+                    <tr><th class="text-muted small text-uppercase py-3">Glazing &amp; Facade</th><td class="py-3 fw-medium" id="pdSpecWindows"></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="tab-pane fade" id="tabFloorplan">
+              <div class="bg-white rounded-3 border p-4 text-center">
+                <i class="fa-solid fa-compass-drafting fa-3x text-gold mb-3"></i>
+                <h5 class="fw-bold">Architectural Floor Plans &amp; CAD Brochure</h5>
+                <p class="text-muted small mx-auto" style="max-width: 460px;">Full-scale typical floor plans, parking layouts, and rooftop leisure deck blueprints are available in our downloadable architectural dossier.</p>
+                <button type="button" class="btn btn-gold btn-sm js-open-inquiry" data-project="Download Floor Plan Dossier">
+                  <i class="fa-solid fa-file-pdf me-2"></i> Request Floor Plan PDF
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sticky Concierge Inquiry Sidebar -->
+        <div class="col-lg-4">
+          <div class="bg-obsidian text-white rounded-4 p-4 sticky-top shadow-lg" style="top: 104px; border: 1px solid var(--border-gold);">
+            <span class="small text-gold-light text-uppercase fw-bold" style="letter-spacing: 0.14em;">Private Concierge</span>
+            <h4 class="fw-bold mt-1 mb-3">Book a Private Site Visit</h4>
+            <form class="js-demo-form">
+              <div class="alert alert-success d-none js-form-feedback small"></div>
+              <div class="mb-3">
+                <label class="form-label small text-white-50">Project</label>
+                <input type="text" id="sidebarProjectName" class="form-control form-control-glass" readonly>
+              </div>
+              <div class="mb-3">
+                <label class="form-label small text-white-50">Your Name</label>
+                <input type="text" class="form-control form-control-glass" placeholder="Full Name" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label small text-white-50">Phone / WhatsApp</label>
+                <input type="tel" class="form-control form-control-glass" placeholder="+880 1950-464197" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label small text-white-50">Email</label>
+                <input type="email" class="form-control form-control-glass" placeholder="you@example.com">
+              </div>
+              <button type="submit" class="btn btn-gold w-100 mb-2">Request Private Viewing</button>
+              <a href="tel:+8801950464197" class="btn btn-outline-gold w-100 btn-sm">
+                <i class="fa-solid fa-phone me-2"></i> Call Advisor Directly
+              </a>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== UNIFIED FOOTER ==================== -->
+  <footer class="footer-luxury">
+    <div class="container">
+      <div class="row g-4 js-footer-reveal">
+        <div class="col-lg-4">
+          <a class="brand-mark mb-3" href="index.html">
+            <img src="assets/images/logo.png" alt="Tasfia Landmark Logo" class="footer-logo-img">
+            <span>
+              <span class="brand-text-main">Tasfia Landmark</span>
+              <span class="brand-text-sub">Construction Ltd.</span>
+            </span>
+          </a>
+          <p class="small mt-3" style="max-width: 340px;">
+            Building with Precision, Delivering with Trust. Committed to BNBC-certified luxury residences and innovative engineering across Dhaka, Bangladesh.
+          </p>
+          <div class="d-flex gap-2 mt-4">
+            <a href="contact.html" class="social-circle" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="contact.html" class="social-circle" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="contact.html" class="social-circle" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="contact.html" class="social-circle" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h5>Company</h5>
+          <a href="about.html" class="footer-link">About Us</a>
+          <a href="projects.html" class="footer-link">All Projects</a>
+          <a href="landowners.html" class="footer-link">Landowners (JV)</a>
+          <a href="contact.html" class="footer-link">Contact Desk</a>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h5>Projects</h5>
+          <a href="projects.html?status=ongoing" class="footer-link">Ongoing</a>
+          <a href="projects.html?status=upcoming" class="footer-link">Upcoming</a>
+          <a href="projects.html?status=completed" class="footer-link">Handover</a>
+          <a href="index.html#calculators" class="footer-link">EMI &amp; Land Tools</a>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h5>Location &amp; Contact</h5>
+          <p class="small mb-2"><i class="fa-solid fa-location-dot text-gold-light me-2"></i> Dhaka, Bangladesh, 1100</p>
+          <p class="small mb-2"><i class="fa-solid fa-phone text-gold-light me-2"></i> <a href="tel:+8801950464197" class="text-reset">+880 1950-464197</a></p>
+          <p class="small mb-0"><i class="fa-solid fa-envelope text-gold-light me-2"></i> <a href="mailto:tasfiyaanur.0199@gmail.com" class="text-reset">tasfiyaanur.0199@gmail.com</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center">
+        <div>&copy; 2026 Tasfia Landmark Construction Ltd. All Rights Reserved. &nbsp;|&nbsp; Building with Precision, Delivering with Trust.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Chat -->
+  <a href="tel:+8801950464197" class="floating-whatsapp" title="Call or WhatsApp +880 1950-464197" aria-label="WhatsApp Concierge">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Scroll-to-Top Button -->
+  <button type="button" id="scrollTopBtn" class="scroll-top-btn" title="Back to Top" aria-label="Scroll to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Mobile Sticky Action Bar -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:+8801950464197" class="mobile-sticky-btn">
+      <i class="fa-solid fa-phone"></i>
+      <span>Call Now</span>
+    </a>
+    <a href="projects.html" class="mobile-sticky-btn">
+      <i class="fa-solid fa-building"></i>
+      <span>Projects</span>
+    </a>
+    <button type="button" class="mobile-sticky-btn btn-cta-mobile border-0 js-open-inquiry" data-project="Mobile Quick Visit">
+      <i class="fa-regular fa-calendar-check"></i>
+      <span>Book Visit</span>
+    </button>
+  </div>
+
+  <!-- Private Visit Inquiry Modal -->
+  <div class="modal fade" id="siteVisitModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg overflow-hidden">
+        <div class="modal-header bg-obsidian text-white border-0">
+          <div>
+            <span class="small text-gold-light text-uppercase fw-bold" style="letter-spacing: 0.14em;">Concierge Desk</span>
+            <h5 class="modal-title fw-bold mb-0">Request Brochure / Private Viewing</h5>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4 bg-ivory">
+          <form class="js-demo-form">
+            <div class="alert alert-success d-none js-form-feedback small"></div>
+            <div class="mb-3"><label class="form-label small fw-semibold">Topic</label><input type="text" id="modalProjectInput" class="form-control" readonly></div>
+            <div class="mb-3"><label class="form-label small fw-semibold">Full Name</label><input type="text" class="form-control" required></div>
+            <div class="mb-3"><label class="form-label small fw-semibold">Phone / WhatsApp</label><input type="tel" class="form-control" required></div>
+            <button type="submit" class="btn btn-gold w-100">Send Request</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/projects-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

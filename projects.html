@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signature Projects | Tasfia Landmark Construction</title>
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="stylesheet" href="assets/fonts/poppins/400.css">
+  <link rel="stylesheet" href="assets/fonts/poppins/500.css">
+  <link rel="stylesheet" href="assets/fonts/poppins/600.css">
+  <link rel="stylesheet" href="assets/fonts/poppins/700.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ==================== UNIFIED HEADER ==================== -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-luxury global-navbar navbar-solid" aria-label="Main Navigation">
+    <div class="container">
+      <a class="navbar-brand brand-mark py-0" href="index.html" aria-label="Tasfia Landmark Construction Home">
+        <img src="assets/images/logo.png" alt="Tasfia Landmark Construction Logo" class="brand-logo-img">
+      </a>
+
+      <div class="d-flex align-items-center ms-auto">
+        <button type="button" class="mobile-menu-trigger" id="openArchMenu" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="archMenuOverlay">
+          <span class="mobile-menu-label">MENU</span>
+          <span class="mobile-menu-bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Dimmed Backdrop for Slide-In Drawer -->
+  <div id="archMenuBackdrop" class="arch-menu-backdrop" aria-hidden="true"></div>
+
+  <!-- Sleek Slide-In Mobile & Desktop Menu Drawer -->
+  <aside id="archMenuOverlay" class="arch-menu-overlay" aria-label="Site Navigation Drawer" aria-hidden="true">
+    <div class="arch-drawer-inner">
+      <div class="arch-drawer-header">
+        <a class="brand-mark" href="index.html" aria-label="Tasfia Landmark Construction">
+          <img src="assets/images/logo.png" alt="Tasfia Landmark Logo" class="arch-drawer-logo">
+        </a>
+        <button type="button" id="closeArchMenu" class="arch-close-btn" aria-label="Close Navigation Menu">
+          <span>CLOSE</span>
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="arch-drawer-nav" aria-label="Drawer Links">
+        <a href="index.html" class="arch-menu-link"><span>Home</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="projects.html" class="arch-menu-link"><span>Signature Projects</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="index.html#services" class="arch-menu-link"><span>Services &amp; Collections</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="index.html#processSection" class="arch-menu-link"><span>Construction Process</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="index.html#calculators" class="arch-menu-link"><span>EMI &amp; Land Tools</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="landowners.html" class="arch-menu-link"><span>Landowners (JV)</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="about.html" class="arch-menu-link"><span>About Company</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="contact.html" class="arch-menu-link"><span>Contact Concierge</span><i class="fa-solid fa-arrow-right"></i></a>
+      </nav>
+
+      <div class="arch-drawer-footer">
+        <div class="arch-drawer-contact">
+          <div><i class="fa-solid fa-phone text-gold-light me-2"></i><a href="tel:+8801950464197">+880 1950-464197</a></div>
+          <div><i class="fa-solid fa-envelope text-gold-light me-2"></i><a href="mailto:tasfiyaanur.0199@gmail.com">tasfiyaanur.0199@gmail.com</a></div>
+          <div><i class="fa-solid fa-location-dot text-gold-light me-2"></i><span>Dhaka, Bangladesh, 1100</span></div>
+        </div>
+        <button type="button" class="btn btn-gold w-100 js-open-inquiry js-close-drawer-trigger" data-project="Private Site Visit">
+          <i class="fa-regular fa-calendar-check me-2"></i> Book Site Visit
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Directory Filter & Listings -->
+  <section class="section-padding bg-ivory subpage-main-section">
+    <div class="container">
+      <div class="mb-4">
+        <h1 class="section-display-title mb-2">Signature Projects</h1>
+        <p class="text-muted mb-0">Explore our BNBC-certified luxury residences and Grade-A corporate landmarks across Dhaka.</p>
+      </div>
+
+      <!-- Clean Responsive Filter Bar -->
+      <div class="bg-white p-3 p-md-4 rounded-4 border shadow-sm mb-4">
+        <div class="row g-2 g-lg-3 align-items-end">
+          <div class="col-12 col-lg-3">
+            <label for="dirSearch" class="form-label small fw-bold text-uppercase text-muted d-none d-lg-block">Keyword</label>
+            <div class="d-flex gap-2">
+              <div class="input-group">
+                <span class="input-group-text bg-light border-end-0 text-muted"><i class="fa-solid fa-magnifying-glass"></i></span>
+                <input type="text" id="dirSearch" class="form-control border-start-0" placeholder="Search project or area...">
+              </div>
+              <button class="btn btn-obsidian d-lg-none flex-shrink-0 px-3" type="button" data-bs-toggle="collapse" data-bs-target="#mobileFiltersCollapse" aria-expanded="false" aria-controls="mobileFiltersCollapse">
+                <i class="fa-solid fa-sliders me-1 text-gold-light"></i> Filter
+              </button>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-9 collapse d-lg-block" id="mobileFiltersCollapse">
+            <div class="row g-3 pt-3 pt-lg-0 align-items-end">
+              <div class="col-12 col-sm-6 col-lg-3">
+                <label for="dirZone" class="form-label small fw-bold text-uppercase text-muted mb-1">Location</label>
+                <select id="dirZone" class="form-select">
+                  <option value="all">All Zones</option>
+                  <option value="Gulshan">Gulshan</option>
+                  <option value="Banani">Banani</option>
+                  <option value="Bashundhara">Bashundhara</option>
+                  <option value="Dhanmondi">Dhanmondi</option>
+                  <option value="Uttara">Uttara</option>
+                </select>
+              </div>
+              <div class="col-12 col-sm-6 col-lg-3">
+                <label for="dirCategory" class="form-label small fw-bold text-uppercase text-muted mb-1">Category</label>
+                <select id="dirCategory" class="form-select">
+                  <option value="all">All Types</option>
+                  <option value="residential">Residential</option>
+                  <option value="commercial">Commercial</option>
+                </select>
+              </div>
+              <div class="col-12 col-sm-6 col-lg-3">
+                <label for="dirStatus" class="form-label small fw-bold text-uppercase text-muted mb-1">Status</label>
+                <select id="dirStatus" class="form-select">
+                  <option value="all">Any Status</option>
+                  <option value="ongoing">Ongoing</option>
+                  <option value="upcoming">Upcoming</option>
+                  <option value="completed">Ready</option>
+                </select>
+              </div>
+              <div class="col-12 col-sm-6 col-lg-3">
+                <div class="d-flex justify-content-between mb-1">
+                  <label for="dirMaxPrice" class="form-label small fw-bold text-uppercase text-muted mb-0">Max Budget</label>
+                  <span id="dirMaxPriceVal" class="small fw-bold text-gold">Up to 12.0 Cr</span>
+                </div>
+                <input type="range" id="dirMaxPrice" class="form-range" min="2" max="12" step="0.5" value="12">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Result Bar + Grid/List Toggle -->
+      <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-3">
+        <div class="d-flex align-items-center gap-3">
+          <strong id="dirResultCount" class="text-dark">6 Signature Properties Found</strong>
+          <button type="button" id="clearDirFilters" class="btn btn-link btn-sm text-gold p-0 fw-semibold">Reset Filters</button>
+        </div>
+        <div class="btn-group" role="group" aria-label="View Switcher">
+          <button type="button" class="btn btn-outline-dark btn-sm active js-view-toggle" data-view="grid" title="Grid View">
+            <i class="fa-solid fa-grip"></i> Grid
+          </button>
+          <button type="button" class="btn btn-outline-dark btn-sm js-view-toggle" data-view="list" title="List View">
+            <i class="fa-solid fa-list"></i> List
+          </button>
+        </div>
+      </div>
+
+      <!-- Projects Container -->
+      <div id="directoryProjectsGrid" class="row g-4"></div>
+    </div>
+  </section>
+
+  <!-- ==================== UNIFIED FOOTER ==================== -->
+  <footer class="footer-luxury">
+    <div class="container">
+      <div class="row g-4 js-footer-reveal">
+        <div class="col-lg-4">
+          <a class="brand-mark mb-3" href="index.html">
+            <img src="assets/images/logo.png" alt="Tasfia Landmark Logo" class="footer-logo-img">
+            <span>
+              <span class="brand-text-main">Tasfia Landmark</span>
+              <span class="brand-text-sub">Construction Ltd.</span>
+            </span>
+          </a>
+          <p class="small mt-3" style="max-width: 340px;">
+            Building with Precision, Delivering with Trust. Committed to BNBC-certified luxury residences and innovative engineering across Dhaka, Bangladesh.
+          </p>
+          <div class="d-flex gap-2 mt-4">
+            <a href="contact.html" class="social-circle" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="contact.html" class="social-circle" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="contact.html" class="social-circle" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="contact.html" class="social-circle" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <h5>Company</h5>
+          <a href="about.html" class="footer-link">About Us</a>
+          <a href="projects.html" class="footer-link">All Projects</a>
+          <a href="landowners.html" class="footer-link">Landowners (JV)</a>
+          <a href="contact.html" class="footer-link">Contact Desk</a>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h5>Projects</h5>
+          <a href="projects.html?status=ongoing" class="footer-link">Ongoing</a>
+          <a href="projects.html?status=upcoming" class="footer-link">Upcoming</a>
+          <a href="projects.html?status=completed" class="footer-link">Handover</a>
+          <a href="index.html#calculators" class="footer-link">EMI &amp; Land Tools</a>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h5>Location &amp; Contact</h5>
+          <p class="small mb-2"><i class="fa-solid fa-location-dot text-gold-light me-2"></i> Dhaka, Bangladesh, 1100</p>
+          <p class="small mb-2"><i class="fa-solid fa-phone text-gold-light me-2"></i> <a href="tel:+8801950464197" class="text-reset">+880 1950-464197</a></p>
+          <p class="small mb-0"><i class="fa-solid fa-envelope text-gold-light me-2"></i> <a href="mailto:tasfiyaanur.0199@gmail.com" class="text-reset">tasfiyaanur.0199@gmail.com</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center">
+        <div>&copy; 2026 Tasfia Landmark Construction Ltd. All Rights Reserved. &nbsp;|&nbsp; Building with Precision, Delivering with Trust.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Chat -->
+  <a href="tel:+8801950464197" class="floating-whatsapp" title="Call or WhatsApp +880 1950-464197" aria-label="WhatsApp Concierge">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Scroll-to-Top Button -->
+  <button type="button" id="scrollTopBtn" class="scroll-top-btn" title="Back to Top" aria-label="Scroll to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Mobile Sticky Action Bar -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:+8801950464197" class="mobile-sticky-btn">
+      <i class="fa-solid fa-phone"></i>
+      <span>Call Now</span>
+    </a>
+    <a href="projects.html" class="mobile-sticky-btn">
+      <i class="fa-solid fa-building"></i>
+      <span>Projects</span>
+    </a>
+    <button type="button" class="mobile-sticky-btn btn-cta-mobile border-0 js-open-inquiry" data-project="Mobile Quick Visit">
+      <i class="fa-regular fa-calendar-check"></i>
+      <span>Book Visit</span>
+    </button>
+  </div>
+
+  <!-- Private Visit Inquiry Modal -->
+  <div class="modal fade" id="siteVisitModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg overflow-hidden">
+        <div class="modal-header bg-obsidian text-white border-0">
+          <div>
+            <span class="small text-gold-light text-uppercase fw-bold" style="letter-spacing: 0.14em;">Concierge Desk</span>
+            <h5 class="modal-title fw-bold mb-0">Schedule a Private Viewing</h5>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4 bg-ivory">
+          <form class="js-demo-form">
+            <div class="alert alert-success d-none js-form-feedback small"></div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Selected Project / Topic</label>
+              <input type="text" id="modalProjectInput" class="form-control" value="Private Consultation" readonly>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-semibold">Full Name</label>
+              <input type="text" class="form-control" placeholder="e.g. Tanvir Ahmed" required>
+            </div>
+            <div class="row g-3 mb-3">
+              <div class="col-sm-6">
+                <label class="form-label small fw-semibold">Phone / WhatsApp</label>
+                <input type="tel" class="form-control" placeholder="+880 1950-464197" required>
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label small fw-semibold">Preferred Date</label>
+                <input type="date" class="form-control" required>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-gold w-100">Confirm Private Appointment</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/projects-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
